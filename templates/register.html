@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask login app - register</title>
+    <link
+
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+
+rel="stylesheet"
+
+integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+
+crossorigin="anonymous"
+
+/>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div align="center">
+    <div align="center" class="border">
+    <div class="header">
+    <h1 class="word">Register</h1>
+    </div>
+    <h2 class="word">
+    <form action="/register" method="POST">
+    <div class="msg">{{msg}}</div>
+    <input id="username" name="username" type="text" placeholder="Enter your username" class="textbox"></br></br>
+    <input id="password" name="password" type="text" placeholder="Enter your Password" class="textbox"></br></br>
+    <input id="email" name="email" type="text" placeholder="Enter your Email" class="textbox"></br></br>
+    <input type="submit" value="Sign Up" class="btn"></br></br>
+    </form>
+    </h2>
+    <p class="bottom"> Already have account? <a class="bottom" href="/login"> Sign In here</a></p>
+    </div>
+    </div>
+</body>
+</html>
+</body>
+</html>

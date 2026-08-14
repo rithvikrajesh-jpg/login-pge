@@ -1,0 +1,23 @@
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center; 
+}
+
+#reg_btn{
+    background-color: deeppink
+    color ghostwhite
+    padding 5px 10px
+    border-radius 5px
+    text-decoration none;
+    margin: 10px
+}
+
+#login_btn{
+    background-color: deepskyblue
+}
+
+#login_btn:hover{
+    background-color: deeppink
+}
